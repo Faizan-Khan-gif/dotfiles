@@ -1,0 +1,108 @@
+/* Global Reset and Font Definitions */
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "sans-serif"; /* Removed JetBrains Mono */
+    font-weight: bold;
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: transparent;
+}
+
+/* Base structural blocks - Added #custom-power_profile and #backlight here */
+#custom-wm-icon,
+#custom-window-title,
+#clock,
+#network,
+#pulseaudio,
+#backlight,
+#battery,
+#custom-power_profile,
+#tray {
+    background-color: rgba(15, 17, 26, 0.75); /* Modern deep glass instead of solid black */
+    color: #c0caf5;
+    padding: 4px 14px;
+    margin: 4px 3px;
+    border-radius: 8px; /* Clean modern squircle instead of 20px bubble pills */
+    border: 1px solid rgba(255, 255, 255, 0.08); /* Sophisticated faint border */
+    transition: all 0.3s ease;
+}
+
+/* --- Left Side Modules --- */
+#custom-wm-icon {
+    color: #7aa2f7;
+    margin-right: 0px;
+    border-radius: 8px 0px 0px 8px; 
+    border-right: none;
+    background: linear-gradient(90deg, rgba(122, 162, 247, 0.15), transparent);
+}
+
+#custom-window-title {
+    color: #a9b1d6;
+    margin-left: 0px;
+    border-radius: 0px 8px 8px 0px;
+}
+
+/* --- Center Side Modules --- */
+#clock {
+    color: #bb9af7;
+    padding: 4px 20px;
+    border: 1px solid rgba(187, 154, 247, 0.3); /* Subtle purple glow edge */
+}
+
+/* --- Right Side Modules --- */
+#network {
+    color: #2ac3de; /* Crisp Neon Teal */
+}
+
+#network.disconnected {
+    color: #f7768e;
+}
+
+#pulseaudio {
+    color: #7accff;
+}
+
+/* Fixed Brightness Styling */
+#backlight {
+    color: #e0af68; /* Warm light glow */
+}
+
+#battery {
+    color: #9ece6a;
+}
+
+#battery.warning {
+    color: #ff9e3b;
+}
+
+#battery.critical {
+    color: #f7768e;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#tray {
+    background-color: rgba(26, 27, 38, 0.6);
+}
+
+/* Fixed Power Profile - Now blends cleanly with your theme elements */
+#custom-power_profile {
+    color: #ffb86c; /* Keeping your sexy orange accent */
+    border: 1px solid rgba(255, 184, 108, 0.3); /* Soft orange matching edge */
+    min-width: 24px; 
+}
+
+/* System Alerts */
+@keyframes blink {
+    to {
+        background-color: rgba(247, 118, 142, 0.4);
+        color: #ffffff;
+    }
+}

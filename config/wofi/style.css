@@ -1,0 +1,75 @@
+/* =============================================================================
+ * Modern Floating Glass Theme for Wofi
+ * ============================================================================= */
+
+/* The outer window wrapper */
+window {
+    margin: 10px;
+    font-family: "sans-serif";
+    font-size: 14px;
+    background-color: transparent;
+}
+
+/* The primary container box */
+#outer-box {
+    margin: 5px;
+    padding: 15px;
+    background-color: rgba(15, 17, 26, 0.82); /* Matches your Waybar glass perfectly */
+    border: 1px solid rgba(255, 255, 255, 0.08); /* Faint ambient highlight edge */
+    border-radius: 12px; /* Smooth rounded squircle layout */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Deep shadow to separate it from wallpaper */
+}
+
+/* The Search Input Field */
+#input {
+    margin-bottom: 15px;
+    padding: 10px 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: #e2e8f0;
+    background-color: rgba(255, 255, 255, 0.03);
+    /* Subtle neon teal accent glow when typing to match your network color */
+    box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+#input:focus {
+    border: 1px solid rgba(42, 195, 222, 0.5);
+    box-shadow: 0 0 10px rgba(42, 195, 222, 0.2);
+}
+
+/* Inner scrollable list wrapper */
+#scroll {
+    margin: 0px;
+    padding: 5px;
+}
+
+/* Individual row item container */
+#text {
+    margin: 3px 0px;
+    padding: 8px 12px;
+    color: #c0caf5; /* Sleek Tokyo-Night style slate-text */
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+/* Unselected item hovering */
+#entry:hover #text {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: #f1f5f9;
+}
+
+/* The Active / Selected Row Item */
+#entry:selected #text {
+    color: #ffffff;
+    /* Soft premium purple gradient to complement your wallpaper and clock module */
+    background: linear-gradient(90deg, rgba(187, 154, 247, 0.45), rgba(122, 162, 247, 0.2));
+    border: 1px solid rgba(187, 154, 247, 0.4);
+}
+
+/* Hide the ugly default image placeholders if icons aren't loaded */
+/* Properly space out the newly enabled application icons */
+#img {
+    margin-right: 12px;
+    background-color: transparent;
+    border-radius: 4px; /* Gives square app icons a subtle soft edge */
+}

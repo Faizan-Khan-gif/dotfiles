@@ -1,0 +1,32 @@
+# ===== Safe Legacy Effects Config =====
+ignore-empty-password
+show-failed-attempts
+
+# Capture the desktop and apply a fast box blur
+screenshots
+effect-blur=7x5
+
+# Indicator Dimension Tweaks
+indicator
+indicator-radius=100
+indicator-thickness=7
+
+# Dark Minimalist Accent Layout
+color=1e1e2eff
+inside-color=11111bff
+inside-clear-color=11111bff
+inside-ver-color=11111bff
+inside-wrong-color=11111bff
+
+ring-color=313244ff
+ring-clear-color=a6adc8ff
+ring-ver-color=89aa61ff
+ring-wrong-color=f38ba8ff
+
+key-hl-color=c9b890ff
+bs-hl-color=f38ba8ff
+
+text-color=c9b890ff
+text-clear-color=a6adc8ff
+text-ver-color=89aa61ff
+text-wrong-color=f38ba8ff

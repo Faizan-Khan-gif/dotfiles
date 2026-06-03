@@ -1,0 +1,31 @@
+# Master Layout Parameters
+max-visible=5
+sort=-time
+layer=overlay
+anchor=top-right
+
+# Dimensionality - Making them look like sleek modular cards
+width=320
+height=110
+margin=16
+padding=14
+border-size=2
+border-radius=14
+
+# The Core Cyberpunk Aesthetic Palette
+font=JetBrainsMono Nerd Font Bold 11
+background-color=#0b0e14ff
+text-color=#c0caf5ff
+border-color=#f9e2afff
+
+# Dynamic Timing Variables (Dismisses after 6 seconds)
+default-timeout=6000
+ignore-timeout=0
+
+# Progress bars inside notifications (e.g., volume/brightness changes)
+progress-color=source #7aa2f7ff
+
+# Urgency Profile Overrides
+[urgency=high]
+border-color=#f7768eff
+default-timeout=0

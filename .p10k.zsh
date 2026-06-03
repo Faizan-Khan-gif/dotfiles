@@ -1,0 +1,6 @@
+function prompt_battery() {
+  # ... some code ...
+ # echo "Plugged"        # <-- KILL THIS LINE
+  # ... some more code ...
+ #echo "Discharging"    # <-- KILL THIS LINE TOO
+}

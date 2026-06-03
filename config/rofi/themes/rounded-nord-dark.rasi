@@ -1,0 +1,73 @@
+/* Clean Slate Dark Theme - No Imports, No Loops */
+* {
+    bg: #1e1e2e;
+    fg: #cdd6f4;
+    accent: #89b4fa;
+    button: #313244;
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    width: 35%;
+    border: 2px;
+    border-color: @accent;
+    border-radius: 12px;
+    padding: 20px;
+    background-color: @bg;
+}
+
+mainbox {
+    children: [ inputbar, listview ];
+    background-color: transparent;
+}
+
+inputbar {
+    children: [ prompt, entry ];
+    padding: 10px;
+    background-color: @button;
+    border-radius: 8px;
+    margin: 0px 0px 10px 0px;
+}
+
+prompt {
+    background-color: @accent;
+    text-color: #1e1e2e;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+entry {
+    padding: 5px;
+    text-color: @fg;
+    background-color: transparent;
+}
+
+listview {
+    lines: 8;
+    columns: 1;
+    fixed-height: true;
+    background-color: transparent;
+}
+
+element {
+    padding: 8px;
+    border-radius: 6px;
+    background-color: transparent;
+}
+
+element selected {
+    background-color: @accent;
+    text-color: #1e1e2e;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+}
+
+element-icon {
+    size: 24px;
+    background-color: transparent;
+    margin: 0 10px 0 0;
+}
